@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "n_patients": 8000,
+  "n_hours": 24,
+  "n_features": 28,
+  "sepsis_prior": 0.085,
+  "python": "3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]",
+  "platform": "Linux-6.18.5-x86_64-with-glibc2.39",
+  "numpy": "2.4.4",
+  "pandas": "3.0.2",
+  "sklearn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "seaborn": "0.13.2",
+  "results_md5": 4389820704716722435
+}

@@ -1,0 +1,7 @@
+Variant,AUROC,AUPRC
+Full KG-MedNet,0.7347,0.2841
+− KG features,0.7382,0.2761
+− OOF stacking,0.721,0.2547
+− HistGB branch,0.7351,0.2835
+− MLP branch,0.7355,0.2837
+− Class weighting,0.7377,0.2905
